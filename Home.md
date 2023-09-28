@@ -6,7 +6,7 @@ Parts of this documentation may get obsolete as development progresses. Please n
 
 ### Getting started with MUSA
 
-* [Installation][[MUSA Installation Guide]]
+* [Installation[MUSA Installation Guide]]
 * [Trace Generation](Trace Generation)
 * [Running Simulations](Running Simulations)
 * [Analysing Simulation Results with Paraver](Analysing Simluation Results with Paraver)
