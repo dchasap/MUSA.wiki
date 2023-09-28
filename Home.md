@@ -6,10 +6,10 @@ Parts of this documentation may get obsolete as development progresses. Please n
 
 ### Getting started with MUSA
 
-* [[Installation | MUSA Installation Guide]]
-* [Trace Generation](Trace Generation)
-* [Running Simulations](Running Simulations)
-* [Analysing Simulation Results with Paraver](Analysing Simluation Results with Paraver)
+* [[Installation Guide]]
+* [[Trace Generation]]
+* [[Running Simulations]]
+* [[Analysing Simulation Results with Paraver]]
 
 ### Getting Help
 * For help you can contact Dimitrios Chasapis (dimitrios.chasapis@bsc.es)
