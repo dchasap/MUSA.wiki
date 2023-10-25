@@ -2,8 +2,6 @@
 
 [MUSA](home) description...
 
-Parts of this documentation may get obsolete as development progresses. Please notify the developers when you find something obsolete in these entries.
-
 ### Getting started with MUSA
 
 * [[Installation Guide]]
